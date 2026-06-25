@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://medanalsa3a.com/sitemap.xml
+
+# Block unnecessary files
+Disallow: /cgi-bin/
+Disallow: /tmp/
+Disallow: /private/
+
+# Allow important assets
+Allow: /image.png
+Allow: /*.css$
+Allow: /*.js$
